@@ -1,12 +1,13 @@
-# FlyEnv
+# COMP1879
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/xpf0000/FlyEnv/master/build/256x256.png" width="180" alt="FlyEnv Logo" />
+  <img src="" />
 
-  <h1>Manage Local Dev Stacks, AI Coding CLIs, and MCP Natively</h1>
+  <h1>Based on original: FlyEnv Manage Local Dev Stacks, AI Coding CLIs, and MCP Natively</h1>
 
   <p>
-    <strong>FlyEnv is a desktop app for managing local development environments on Windows, macOS, and Linux.</strong><br>
+    <strong>comp1879 is a modified and adapted FlyEnv desktop app for managing local development environments on Windows, macOS, and Linux.</strong><br>
+    This repository has been customised for the teachings of Databases and Data Infrastructure at the University of Greenwich London UK. This more of a educational focus no buying or selling here.
     Install and run PHP, Node.js, Python, Java, .NET, Flutter, web servers, databases, queues, AI tools, AI coding CLIs, SSL, local domains, reverse proxies, and cron jobs from one UI.<br>
     Connect local services and project context to AI clients through the built-in FlyEnv MCP Server.<br>
     Use native binaries, switch versions per project, and keep your system PATH clean—<strong>no Docker required</strong>.
@@ -15,13 +16,14 @@
 *Best for web, backend, mobile, and full-stack developers who want local services without container overhead.*
 
   <p>
-    <a href="https://github.com/xpf0000/FlyEnv/releases"><img src="https://img.shields.io/github/release/xpf0000/FlyEnv.svg" alt="GitHub release"></a>
-    <a href="https://github.com/xpf0000/FlyEnv/releases"><img src="https://img.shields.io/github/downloads/xpf0000/FlyEnv/total.svg" alt="Total Downloads"></a>
+    <a href="https://github.com/sanyaade-teachings/comp1879/releases"><img src="https://img.shields.io/github/release/sanyaade-teachings/comp1879/FlyEnv.svg" alt="GitHub release"></a>
+    <a href="https://github.com/sanyaade-teachings/comp1879/releases"><img src="https://img.shields.io/github/downloads/sanyaade-teachings/comp1879/total.svg" alt="Total Downloads"></a>
     <a href="https://ko-fi.com/R5R2OJXTM"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="ko-fi"></a>
   </p>
 </div>
 
-## What Can You Do With FlyEnv?
+## What Can You Do With Comp1879?
+## Same as with FlyEnv but with learning and teachings enhancements
 
 * **Install runtimes on demand:** PHP, Node.js, Python, Java, .NET, Flutter, Go, Rust, Ruby, Bun, Deno, and more.
 * **Run local services:** Nginx, Apache, Caddy, MySQL, PostgreSQL, MongoDB, Redis, RabbitMQ, Elasticsearch, Minio/RustFS, and other common development dependencies.
@@ -39,7 +41,7 @@ cd ~/projects/modern-laravel
 php -v   # PHP 8.3 (auto-switched)
 ```
 
-## Is FlyEnv For You?
+## Is Comp879 For You?
 
 | Choose FlyEnv if you... | It may not be the best fit if you... |
 | :--- | :--- |
@@ -298,10 +300,8 @@ Check out our [Development Guide](./DEV.md) to get started.
 
 ## Community & Support
 
-* **Technical Deep Dive:** [Architecture Analysis](https://deepwiki.com/xpf0000/FlyEnv)
-* **Facebook Group:**[Facebook Group](https://www.facebook.com/groups/908637655411162)
-* **Discord:** [Join Community](https://discord.gg/u5SuMGxjPE)
-* **Discussions:** [GitHub Discussions](https://github.com/xpf0000/FlyEnv/discussions)
-* **Website:** [flyenv.com](https://www.flyenv.com)
-
 **License:** Open-source under the [BSD 3-Clause License](https://github.com/xpf0000/FlyEnv/blob/master/LICENSE).
+# CREDIT: 
+## THIS PROJECT IS A SPIN OFF FROM FLYENV (https://github.com/xpf0000/FlyEnv/). 
+## THIS PROJECT WON'T EXIST WITHOUT THE TREMENDOUS EFFORTS AND BRILLIANT WORK FROM THE FLYENV GROUP
+## THANK YOU TO FLYENV
