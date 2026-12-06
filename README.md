@@ -3,7 +3,7 @@
 <div align="center">
   <img src="" />
 
-  <h1>Based on original: FlyEnv Manage Local Dev Stacks, AI Coding CLIs, and MCP Natively</h1>
+  <h1>Based on original: FlyEnv<br> Manage Local Dev Stacks, AI Coding CLIs, and MCP Natively</h1>
 
   <p>
     <strong>comp1879 is a modified and adapted FlyEnv desktop app for managing local development environments on Windows, macOS, and Linux.</strong><br>
